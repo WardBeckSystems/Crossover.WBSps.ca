@@ -1,0 +1,4 @@
+/*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
+/* M418: the ways' curve (flatter than an EQ's) and the samples screens, dark while their way is not used (M418.ts) */
+.peq-curve.xov-curve { aspect-ratio: 200 / 40; }
+.xov-smp.xov-off { opacity: 0.35; }
