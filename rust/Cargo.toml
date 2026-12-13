@@ -1,6 +1,6 @@
 # Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca).
 # The M418 Crossover's DSP: one input split into 2 … 6 ways (Linkwitz-Riley or Butterworth, 12 … 96 dB/oct, the
-# variable filter's sections), each way with its gain, polarity and delay (to the sample). Its own workspace:
+# Plugin-Core filter-design's sections), each way with its gain, polarity and delay (to the sample). Its own workspace:
 # Ward-Beck-Plugin-Core inserts take it by git URL (WBSps.ca/.cargo/config.toml points it at the Tap's clone);
 # the Tap's racks write each way as its own flow wbs-xov-<n>-<way>.
 #   cargo test     (in this folder)
@@ -16,4 +16,4 @@ publish = false
 
 [dependencies]
 serde_json = "1"
-wbs-variable-filter = { git = "https://github.com/WardBeckSystems/Variable-Filter.WBSps.ca" }
+wbs-filter-design = { git = "https://github.com/WardBeckSystems/Ward-Beck-Plugin-Core" }

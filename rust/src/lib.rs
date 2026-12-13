@@ -17,7 +17,7 @@
 //!
 //! An LR of order 2m sums as LP + (−1)^m HP (LR2 and LR6 have the high way inverted inside), and the all-pass is the
 //! Butterworth all-pass of order m. A Butterworth's all-pass is that of its complex poles (exact for odd orders).
-//! The sections are the variable filter's (Variable-Filter.WBSps.ca proto.rs), bilinear: every section of one point
+//! The sections are the variable filter's (Ward-Beck-Plugin-Core filter-design proto.rs), bilinear: every section of one point
 //! shares one warping, so the sum is exact in the digital domain too (the magnitude-matched sections are not
 //! complementary).
 //!
@@ -27,8 +27,8 @@
 //! levelled for them.
 
 use serde_json::{json, Map, Value};
-use wbs_variable_filter::biquad::{self, Cascade, Coef};
-use wbs_variable_filter::proto::{self, Family, Kind};
+use wbs_filter_design::biquad::{self, Cascade, Coef};
+use wbs_filter_design::proto::{self, Family, Kind};
 
 /// The most ways.
 pub const WAYS_MAX: usize = 6;

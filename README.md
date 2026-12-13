@@ -29,13 +29,13 @@ way 1   LP1 · AP2 · AP3 …        way k   HP1 … HP(k−1) · LPk · AP(k+1)
 
 An LR of order 2m sums as LP + (−1)^m HP (LR2 and LR6 invert the high way inside) and its all-pass is the Butterworth
 all-pass of order m. The sections are the variable filter's
-([Variable-Filter.WBSps.ca](https://github.com/WardBeckSystems/Variable-Filter.WBSps.ca) `proto.rs`, bilinear, one
+([Ward-Beck-Plugin-Core](https://github.com/WardBeckSystems/Ward-Beck-Plugin-Core) `filter-design` `proto.rs`, bilinear, one
 warping per point, so the sum is exact in the digital domain too). Each way: gain and polarity, then a delay line to
 the sample. Ward-Beck-Plugin-Core `inserts` lists it as `M418` with `Dsp::ways()` / `Dsp::split()`; the Tap's racks
 (`apps/racks/src/worker.rs`) write the ways. As a one-output insert (`process`) it gives the ways summed.
 
 **Face** ([`web/M418.ts`](web/M418.ts), [`web/index.ts`](web/index.ts)): drawn and driven by the XTM's
-`src/modules/insert-rack.ts` (`units: 3`). The CROSSOVER rack: an M404F FIR Filter (FIR-Filter.WBSps.ca) for the room,
+`src/modules/insert-rack.ts` (`units: 3`). The CROSSOVER rack (the XTM's `src/views/crossover-view.ts`): an M404F FIR Filter (FIR-Filter.WBSps.ca) for the room,
 then three M418: ten modules wide.
 
 Test procedure and link check: [TEST.md](TEST.md).
