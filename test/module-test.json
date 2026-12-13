@@ -1,0 +1,8 @@
+{
+  "views": [
+    {"view": "crossover", "minModules": 4, "models": ["M418"]}
+  ],
+  "api": [
+    {"path": "/api/racks", "keys": ["modules", "racks"]}
+  ]
+}
