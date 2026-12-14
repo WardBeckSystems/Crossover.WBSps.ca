@@ -1,6 +1,6 @@
 {
   "views": [
-    {"view": "crossover", "minModules": 4, "models": ["M418"]}
+    {"view": "crossover", "minModules": 3, "models": ["M418"]}
   ],
   "api": [
     {"path": "/api/racks", "keys": ["modules", "racks"]}
