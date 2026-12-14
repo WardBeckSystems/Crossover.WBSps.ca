@@ -15,6 +15,7 @@
  */
 
 import type { InsertFace, Panel, PanelItem, Setting } from '../../src/modules/insert-rack';
+import { keyName } from '../../src/modules/insert-kit';
 import { dotName } from '../../src/views/xtm/lib/dot-name';
 
 /** Three module widths, mm. Why: six ways of three controls (WBS-NUMBERS: 1 wide unless needed). */
@@ -65,7 +66,8 @@ const PANEL: Panel = {
     { kind: 'led', label: 'IN', at: [W - 30, 157], colour: 'red', meter: 'lamp' },
     { kind: 'wire', from: [W - 30, 157], to: [W - 30, 148] },
     { kind: 'push', key: 'insert', label: 'IN (out: every way silent)', at: [W - 30, 148], d: 9, colour: 'red' },
-    { kind: 'text', at: [W - 21, 144], s: 'IN', size: 2.4 },
+    // its short name letter over letter beside the key (user, 2026-12-13: every on key named as the M466's EQ / INS)
+    keyName('XOV', [W - 30, 148]),
   ],
 };
 
