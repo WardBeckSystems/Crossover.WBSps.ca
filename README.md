@@ -31,11 +31,11 @@ An LR of order 2m sums as LP + (−1)^m HP (LR2 and LR6 invert the high way insi
 all-pass of order m. The sections are the variable filter's
 ([Ward-Beck-Plugin-Core](https://github.com/WardBeckSystems/Ward-Beck-Plugin-Core) `filter-design` `proto.rs`, bilinear, one
 warping per point, so the sum is exact in the digital domain too). Each way: gain and polarity, then a delay line to
-the sample. Ward-Beck-Plugin-Core `inserts` lists it as `M418` with `Dsp::ways()` / `Dsp::split()`; the Tap's racks
+the sample. Ward-Beck-Plugin-Core `inserts` lists it as `M418` with `Dsp::ways()` / `Dsp::split()`; the Tap's buckets
 (`apps/racks/src/worker.rs`) write the ways. As a one-output insert (`process`) it gives the ways summed.
 
 **Face** ([`web/M418.ts`](web/M418.ts), [`web/index.ts`](web/index.ts)): drawn and driven by the XTM's
-`src/modules/insert-rack.ts` (`units: 3`). The CROSSOVER rack (the XTM's `src/views/crossover-view.ts`): three M418, nine modules wide (the M404F FIR Filter
+`src/modules/insert-rack.ts` (`units: 3`). The CROSSOVER bucket (the XTM's `src/views/crossover-view.ts`): three M418, nine modules wide (the M404F FIR Filter
 that stood first moved to PROCESSING → FILTERS on 2026-12-13).
 
 Test procedure and link check: [TEST.md](TEST.md).
