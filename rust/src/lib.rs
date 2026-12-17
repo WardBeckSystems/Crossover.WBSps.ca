@@ -25,6 +25,21 @@
 //!
 //! Why: a PA zone's loudspeakers are 2 … 6 boxes or drivers; the console's zone feed must be split, timed and
 //! levelled for them.
+//!
+//! Build with it: one channel into three ways, the third way 1.5 ms late.
+//!
+//! ```
+//! use serde_json::json;
+//! use wbs_crossover::M418;
+//!
+//! let mut xov = M418::new();
+//! xov.set(json!({"ways": 3, "f1": 250.0, "f2": 2500.0, "d3": 1.5}).as_object().unwrap()).unwrap();
+//! let input = vec![0.1f32; 480];
+//! let mut ways = Vec::new(); // ways[way][channel][frame]
+//! xov.split(48000, &[&input], &mut ways);
+//! assert_eq!((ways.len(), ways[0].len(), ways[0][0].len()), (3, 1, 480));
+//! assert_eq!(xov.samples(2), 72);
+//! ```
 
 use serde_json::{json, Map, Value};
 use wbs_filter_design::biquad::{self, Cascade, Coef};
@@ -41,8 +56,11 @@ const SECTIONS: usize = 48;
 /// The settings of one way: gain dB, polarity inverted, delay ms.
 #[derive(Clone, Copy, Debug, PartialEq)]
 pub struct Way {
+    /// GAIN, dB (−40 … +12)
     pub gain_db: f64,
+    /// INV: the polarity turned
     pub invert: bool,
+    /// DELAY, ms (0 … MAX_MS)
     pub ms: f64,
 }
 
@@ -88,12 +106,17 @@ impl Line {
 
 /// The M418 Crossover.
 pub struct M418 {
+    /// IN: false makes every way silent
     pub on: bool,
+    /// WAYS: how many ways (2 … WAYS_MAX)
     pub ways: usize,
+    /// ALIGN: Linkwitz-Riley or Butterworth
     pub family: Family,
+    /// SLOPE, dB/oct (12 … 96)
     pub slope_db: u32,
     /// the crossover points F1 … F5, Hz (the first ways − 1 are used)
     pub hz: [f64; WAYS_MAX - 1],
+    /// the settings of each way
     pub way: [Way; WAYS_MAX],
     rate: u32,
     chains: Vec<Cascade>,
