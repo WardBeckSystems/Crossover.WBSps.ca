@@ -1,9 +1,9 @@
-# Crossover.WBSps.ca
+# M418-Crossover.WBSps.ca
 
 <!-- made:top -->
 | Module | What it does | Live module | Archive document | Core code |
 |---|---|---|---|---|
-| **M418 Crossover** | ONE INPUT SPLIT INTO 2 TO 6 WAYS | [#crossover](https://xtm.wbsps.ca/#crossover) | new module | [wbs-crossover](https://github.com/WardBeckSystems/Crossover.WBSps.ca/tree/main/rust/src) |
+| **M418 Crossover** | ONE INPUT SPLIT INTO 2 TO 6 WAYS | [#crossover](https://xtm.wbsps.ca/#crossover) | new module | [wbs-crossover](https://github.com/WardBeckSystems/M418-Crossover.WBSps.ca/tree/main/rust/src) |
 <!-- /made:top -->
 
 The **M418 Crossover** of the Ward-Beck XTM (MONITORING → CROSSOVER, three modules wide): one input (1 … 64
@@ -171,7 +171,7 @@ All of them, with their values now: `GET /api/params`.
 <!-- made:hooks -->
 ### DSP and engine
 
-Crate [`wbs-crossover`](https://github.com/WardBeckSystems/Crossover.WBSps.ca/tree/main/rust/src). The code states no latency.
+Crate [`wbs-crossover`](https://github.com/WardBeckSystems/M418-Crossover.WBSps.ca/tree/main/rust/src). The code states no latency.
 
 | Public item | What it does |
 |---|---|
@@ -209,7 +209,7 @@ In `Cargo.toml`:
 
 ```toml
 [dependencies]
-wbs-crossover = { git = "https://github.com/WardBeckSystems/Crossover.WBSps.ca" }
+wbs-crossover = { git = "https://github.com/WardBeckSystems/M418-Crossover.WBSps.ca" }
 ```
 
 The example [rust/examples/use_it.rs](rust/examples/use_it.rs):

@@ -7,7 +7,7 @@
       "view": "crossover",
       "archive": null,
       "from": null,
-      "core": { "repo": "WardBeckSystems/Crossover.WBSps.ca", "path": "rust/src", "crate": "wbs-crossover" },
+      "core": { "repo": "WardBeckSystems/M418-Crossover.WBSps.ca", "path": "rust/src", "crate": "wbs-crossover" },
       "engine": { "plugin": "racks", "device": "M418.*" },
       "io": { "in": "audio", "out": "audio" },
       "guide": [
