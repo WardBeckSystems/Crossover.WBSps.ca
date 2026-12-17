@@ -59,7 +59,7 @@ With XOV out every way is silent, so that a tweeter never gets the full range.
 | SLOPE | 12 … 96 dB/oct (an LR's in steps of 12) |
 | F1 … F5 | the crossover points, between the ways' columns, rising |
 | GAIN | each way, −40 … +12 dB |
-| DELAY | each way, 0 … 1000 ms (the DLY-1K's line; the wheel moves it 0.01 ms); its red screen: the delay in samples |
+| DELAY | each way, 0 … 1000 ms (the M423K's line; the wheel moves it 0.01 ms); its red screen: the delay in samples |
 | INV | each way's polarity |
 | IN (the key marked XOV) | out: every way silent (a full-range signal never reaches a tweeter) |
 
@@ -176,7 +176,7 @@ Crate [`wbs-crossover`](https://github.com/WardBeckSystems/M418-Crossover.WBSps.
 | Public item | What it does |
 |---|---|
 | `const WAYS_MAX: usize = 6` | The most ways. |
-| `const MAX_MS: f64 = 1000.0` | The longest delay of a way, ms (the DLY-1K's). |
+| `const MAX_MS: f64 = 1000.0` | The longest delay of a way, ms (the M423K's). |
 | `struct Way` | The settings of one way: gain dB, polarity inverted, delay ms. |
 | `struct M418` | The M418 Crossover. |
 | `fn new() -> M418` (`M418`) | Makes a 2-way LR 24 dB/oct crossover at 1.2 kHz (the points above it ready for more ways), IN, every way at 0 dB, no delay. |

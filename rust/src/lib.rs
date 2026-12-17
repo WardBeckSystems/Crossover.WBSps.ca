@@ -5,7 +5,7 @@
 //!   WAYS     2 … 6, the crossover points F1 … F5 rising (20 Hz … 20 kHz)
 //!   ALIGN    LR (Linkwitz-Riley: the ways sum flat) or BW (Butterworth: −3 dB at the point)
 //!   SLOPE    12 … 96 dB/oct (an LR's in steps of 12)
-//!   per way  GAIN (−40 … +12 dB), polarity (INV), DELAY (0 … 1000 ms to the sample, the DLY-1K's line)
+//!   per way  GAIN (−40 … +12 dB), polarity (INV), DELAY (0 … 1000 ms to the sample, the M423K's line)
 //!
 //! The ways are a tree that sums to an all-pass: way k is the high passes of the points below it, the low pass of
 //! its own point, and the all-passes of the points above it (what that point's low and high pass sum to), so that
@@ -34,7 +34,7 @@ use wbs_filter_design::proto::{self, Family, Kind};
 
 /// The most ways.
 pub const WAYS_MAX: usize = 6;
-/// The longest delay of a way, ms (the DLY-1K's).
+/// The longest delay of a way, ms (the M423K's).
 pub const MAX_MS: f64 = 1000.0;
 /// The most sections of one way: five high passes of order 16 (8 sections each) and nothing else, or four, a low
 /// pass and room. Why: each way's cascade is taken once.
