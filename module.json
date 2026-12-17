@@ -1,0 +1,24 @@
+{
+  "modules": [
+    {
+      "model": "M418",
+      "name": "Crossover",
+      "does": "ONE INPUT SPLIT INTO 2 TO 6 WAYS",
+      "view": "crossover",
+      "archive": null,
+      "from": null,
+      "core": { "repo": "WardBeckSystems/Crossover.WBSps.ca", "path": "rust/src", "crate": "wbs-crossover" },
+      "engine": { "plugin": "racks", "device": "M418.*" },
+      "io": { "in": "audio", "out": "audio" },
+      "guide": [
+        "PUSH the bottom screw to open RECEIVER.",
+        "PICK the source at RECEIVER.",
+        "TURN WAYS to the number of loudspeakers.",
+        "TURN F1 to the first crossover point.",
+        "TURN GAIN to balance the ways.",
+        "SET XOV in. Its lamp lights.",
+        "LISTEN: each way plays its own band."
+      ]
+    }
+  ]
+}
