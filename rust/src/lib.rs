@@ -26,20 +26,7 @@
 //! Why: a PA zone's loudspeakers are 2 … 6 boxes or drivers; the console's zone feed must be split, timed and
 //! levelled for them.
 //!
-//! Build with it: one channel into three ways, the third way 1.5 ms late.
-//!
-//! ```
-//! use serde_json::json;
-//! use wbs_crossover::M418;
-//!
-//! let mut xov = M418::new();
-//! xov.set(json!({"ways": 3, "f1": 250.0, "f2": 2500.0, "d3": 1.5}).as_object().unwrap()).unwrap();
-//! let input = vec![0.1f32; 480];
-//! let mut ways = Vec::new(); // ways[way][channel][frame]
-//! xov.split(48000, &[&input], &mut ways);
-//! assert_eq!((ways.len(), ways[0].len(), ways[0][0].len()), (3, 1, 480));
-//! assert_eq!(xov.samples(2), 72);
-//! ```
+//! Build with it: `examples/use_it.rs`.
 
 use serde_json::{json, Map, Value};
 use wbs_filter_design::biquad::{self, Cascade, Coef};
