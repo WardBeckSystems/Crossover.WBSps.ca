@@ -74,7 +74,7 @@ one as its source like any flow (PLACE.STAGE.WBSps.ca venues `zones.rs`: a sourc
 | M418 | in | any MXL flow (RECEIVER) | 1 … 64 | the rate of the flow |
 | M418 | out | `wbs-xov-1-1`, named `<source>.Way1` | as the input | as the input |
 
-Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `racks/m418/ways` is `GetRacksM418Ways` and `SetRacksM418Ways`.
+Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `racks/m418/ways` is `GetRacksM418Ways` and `SetRacksM418Ways`; by OSC, the address `/racks/m418/ways`.
 <!-- /made:io -->
 
 ## API
