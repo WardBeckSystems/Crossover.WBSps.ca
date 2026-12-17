@@ -11,13 +11,13 @@
       "engine": { "plugin": "racks", "device": "M418.*" },
       "io": { "in": "audio", "out": "audio" },
       "guide": [
-        "PUSH the bottom screw. PICK the source.",
+        "PUSH the bottom screw.",
+        "PICK the source at RECEIVER.",
+        "PUSH the screw again to close it.",
         "TURN WAYS to 2 for woofer and tweeter.",
         "TURN F1 to the first crossover point.",
-        "TURN GAIN to balance the ways.",
         "PUSH XOV until its lamp lights.",
-        "PICK .Way1 and .Way2 at the amplifier's inputs.",
-        "LISTEN: woofer and tweeter play their own band."
+        "LISTEN to .Way1 and .Way2 on the amplifiers."
       ]
     }
   ]
