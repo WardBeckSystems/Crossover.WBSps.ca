@@ -42,7 +42,7 @@ Open the XTM at [#crossover](https://xtm.wbsps.ca/#crossover). The [Ward-Beck Au
 4. TURN WAYS to 2 for woofer and tweeter.
 5. TURN F1 to the first crossover point.
 6. PUSH XOV until its lamp lights.
-7. LISTEN to .Way1 and .Way2 on the amplifiers.
+7. LISTEN to .Way1, then .Way2, at an M470W.
 <!-- /made:use -->
 
 Put it on the feed of a group of loudspeakers at its RECEIVER. Each way is a flow of its own: send WAY 1 to the low boxes,
